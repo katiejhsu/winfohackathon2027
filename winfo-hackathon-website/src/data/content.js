@@ -187,8 +187,8 @@ export const faqs = [
 ];
 
 export const preHackathonEvents = [
-  "Design Workshop",
-  "All about 'Best Implementation'",
+  "CBDC x WINFO Pitch Workshop",
+  "Base44 x WINFO",
   "Team Formation",
   "Hack the Hackathon",
 ];
@@ -262,16 +262,16 @@ export const contact = {
 };
 export const workshops = [
   {
-    icon: "/assets/resources/icon-design.png",
-    title: "Design Workshop",
-    when: "Thursday, January 15, from 5:30 to 7pm | HUB 214",
-    desc: "🏔️ Interested in leveling up your Figma skills before the WINFO Hackathon? Now's your chance!\n\nJoin Figma Campus Leaders for a hands-on workshop covering Auto Layout, Components, and Variables! These are three essential tools for designing faster, smarter, and more scalable interfaces.\n\nWhether you’re new to Figma or looking to sharpen your skills, this workshop will help you build flexible designs, collaborate more efficiently, and move seamlessly from idea to prototype. Come learn, ask questions, and get hackathon-ready with confidence.",
+    icon: "/assets/resources/icon-code.png",
+    title: "CBDC x WINFO Pitch Workshop",
+    when: "Details TBD",
+    desc: "More details coming soon!",
   },
   {
-    icon: "/assets/resources/icon-code.png",
-    title: "All about ‘Best Implementation’",
-    when: "Thursday, January 15, from 5:30 to 7pm | HUB 214",
-    desc: "lorem ipsum dolor sit amet consectetur adipiscing elit voluptas anim accusamus quas optio in adipiscing optio officia.",
+    icon: "/assets/resources/icon-design.png",
+    title: "Base44 x WINFO",
+    when: "Thursday, January 21, 2027, from 5:30 to 6:30pm",
+    desc: "Come learn how to use Base44 to your advantage during the hackathon! You'll learn how to use Base44 to create an interactive prototype by connecting your work in Figma.\n\nFood will be provided.",
   },
 ];
 
@@ -279,13 +279,13 @@ export const events = [
   {
     icon: "/assets/resources/icon-team.png",
     title: "Team Formation",
-    when: "Thursday, January 15, from 5:30 to 7pm | HUB 214",
-    desc: "lorem ipsum dolor sit amet consectetur adipiscing elit voluptas anim accusamus quas optio in adipiscing optio officia.",
+    when: "Thursday, January 14, from 5:30 to 6:30pm | HUB 214",
+    desc: "Looking for teammates? Come meet other participants and form your team before the hackathon!",
   },
   {
     icon: "/assets/resources/icon-laptop.png",
     title: "Hack the Hackathon",
-    when: "Thursday, January 15, from 5:30 to 7pm | HUB 214",
+    when: "Monday, January 25, from 5:30 to 6:30pm | HUB 214",
     desc: "New to the hackathon or still searching for a team? Hack the Hackathon has you covered 🥾\n\nThis session gives you the opportunity to:\n🥾 Meet other participants and potential teammates\n🌲 Learn more about the hackathon structure, expectations, and tips & tricks\n🏔️ Get your brain working on early ideation and making the most out of our hackathon!\n\nDive in early, explore new ideas, and kick off the hackathon with confidence.",
   },
 ];
