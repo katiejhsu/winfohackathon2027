@@ -1,29 +1,39 @@
 import { useState, useRef, useEffect } from "react";
+import { Link } from "react-router-dom";
 import Footer from "../components/Footer";
 import "./MentorPortal.css";
 
 const infoCards = [
   {
-    icon: "/assets/resources/icon-design.png",
-    title: "Notes",
-    subtitle: "Google Form",
-    desc: "lorem ipsum dolor sit amet consectetur adipiscing elit voluptas anim accusamus quas optio in adipiscing optio officia.",
+    icon: "/assets/resources/icon-team.png",
+    title: "Mentor Shifts",
+    subtitle: "Google Sheets",
+    desc: "View in Google Sheets →",
+    link: "https://docs.google.com/spreadsheets/d/1hYPQo-S6-sDik23YJb91iHkLpcGwUVqPC6D5qcxwZAw/edit?gid=0#gid=0",
   },
   {
     icon: "/assets/resources/icon-code.png",
     title: "Mentor Info Packet",
-    subtitle: "PDF",
-    desc: "lorem ipsum dolor sit amet consectetur adipiscing elit voluptas anim accusamus quas optio in adipiscing optio officia.",
+    subtitle: "Google Doc",
+    desc: "View in Google Docs →",
+    link: "https://docs.google.com/document/d/12rSk9VSD69JNhclOXcQYARPccJIcaRM-WEj-wH_lY0A/edit?tab=t.w0o4welhl6u5",
+  },
+   {
+    icon: "/assets/resources/icon-laptop.png",
+    title: "Track Rubrics",
+    subtitle: "Google Doc",
+    desc: "View in Google Docs →",
+    link: "https://docs.google.com/document/d/1Pwn8jlcHVDqROoFGjuSoLnTmuVGqSfzV0AtS3NmrYyI/edit?tab=t.0#heading=h.vbkj402lsito",
   },
 ];
 
 const devLinks = [
-  { label: "How to collaborate with Github", url: "https://medium.com/@jonathanmines/the-ultimate-github-collaboration-guide-df816e98fb67" },
-  { label: "Intro to Web Dev", url: "https://www.youtube.com/watch?v=ysEN5RaKOlA" },
-  { label: "Intro to CSS Animations", url: "https://www.youtube.com/watch?v=z2LQYsZhsFw" },
+  { label: "Schedule", url: "/#schedule" },
+  { label: "Track Descriptions", url: "/#prize-tracks" },
+  { label: "HUB & Campus Map", url: "https://docs.google.com/document/d/1Pwn8jlcHVDqROoFGjuSoLnTmuVGqSfzV0AtS3NmrYyI/edit?tab=t.0#heading=h.brp045rbcq9t" },
 ];
 
-function MentorCard({ icon, title, subtitle, desc }) {
+function MentorCard({ icon, title, subtitle, desc, link }) {
   return (
     <div className="mentor-card">
       <div className="mentor-card__icon">
@@ -32,7 +42,9 @@ function MentorCard({ icon, title, subtitle, desc }) {
       <div className="mentor-card__body">
         <h5 className="mentor-card__title">{title}</h5>
         <p className="mentor-card__subtitle">{subtitle}</p>
-        <p className="mentor-card__desc">{desc}</p>
+        <a href={link} className="mentor-card__desc" target="_blank" rel="noopener noreferrer">
+          {desc}
+        </a>
       </div>
     </div>
   );
@@ -41,7 +53,12 @@ function MentorCard({ icon, title, subtitle, desc }) {
 function MentorTiles({ items }) {
   return (
     <div className="mentor-tiles">
-      {items.map((item) => (
+      {items.map((item) =>
+        item.url.startsWith("/") ? (
+          <Link className="mentor-tile" key={item.label} to={item.url}>
+            {item.label}
+          </Link>
+        ) : (
         <a
           className="mentor-tile"
           key={item.label}
@@ -51,7 +68,8 @@ function MentorTiles({ items }) {
         >
           {item.label}
         </a>
-      ))}
+        )
+      )}
     </div>
   );
 }
@@ -103,14 +121,11 @@ export default function MentorPortal() {
         <div className="mentor-portal__resources">
           <h2 className="mentor-portal__title">Mentor Resources</h2>
 
-          <h3 className="mentor-portal__subtitle">Information</h3>
-          <h4 className="mentor-portal__label">Workshops</h4>
           {infoCards.map((card) => (
             <MentorCard key={card.title} {...card} />
           ))}
 
-          <h3 className="mentor-portal__subtitle mentor-portal__subtitle--spaced">Project Resources</h3>
-          <h4 className="mentor-portal__label mentor-portal__label--spaced">Development</h4>
+          <h3 className="mentor-portal__subtitle mentor-portal__subtitle--spaced">Additional Resources</h3>
           <MentorTiles items={devLinks} />
         </div>
       </section>

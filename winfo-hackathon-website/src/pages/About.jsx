@@ -78,7 +78,6 @@ export default function About() {
     <>
 
       <main className="about">
-        {/* 1. mountain */}
         <section
           className="bg-slice mountain"
         >
@@ -104,7 +103,6 @@ export default function About() {
           </div>
         </section>
 
-        {/* 2. black cliff */}
         <section
           className="bg-slice cliff"
         >
@@ -133,7 +131,6 @@ export default function About() {
 
         </section>
 
-        {/* 3. sunset */}
         <section
           className="bg-slice sunset"
         >
@@ -146,7 +143,6 @@ export default function About() {
           </div>
         </section>
 
-        {/* 4. orange */}
         <section
           className="bg-slice orange"
         >
@@ -164,29 +160,25 @@ export default function About() {
           </div>
           <div id="speakers" className="speakers">
             <h2 className="speakers-header">Speakers</h2>
-            <p className="speakers-intro">Stay tuned for the announcement of our upcoming hackathon speakers!</p>
-            <div className="speakers-container">
-              <div className="speakers-list">
-                <div className="speaker-card">
-                  <img src="assets/about/speaker-1.png" className="speaker-badge" alt="" />
+            <p className="speakers-intro">We're lining up some amazing speakers. Announcements coming soon!</p>
+            <div className="speakers-list">
+              {[1, 2].map((n) => (
+                <div className="speaker-card" key={n}>
+                  <img
+                    src={`assets/about/speaker-${n}.png`}
+                    className="speaker-badge"
+                    alt="Mystery speaker badge"
+                  />
                   <div className="speaker-info">
-                    <h4>Speaker TBA</h4>
-                    <p></p>
+                    <h4>Mystery Speaker</h4>
+                    <p>Revealed soon!</p>
                   </div>
                 </div>
-                <div className="speaker-card">
-                  <img src="assets/about/speaker-2.png" className="speaker-badge" alt="" />
-                  <div className="speaker-info">
-                    <h4>Speaker TBA</h4>
-                    <p></p>
-                  </div>
-                </div>
-              </div>
+              ))}
             </div>
           </div>
         </section>
 
-        {/* 5. night sky */}
         <section
           className="bg-slice sky"
         >
