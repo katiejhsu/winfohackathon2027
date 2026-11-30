@@ -14,23 +14,23 @@ const infoCards = [
   {
     icon: "/assets/resources/icon-code.png",
     title: "Mentor Info Packet",
-    subtitle: "Google Doc",
-    desc: "View in Google Docs →",
-    link: "https://docs.google.com/document/d/12rSk9VSD69JNhclOXcQYARPccJIcaRM-WEj-wH_lY0A/edit?tab=t.w0o4welhl6u5",
+    subtitle: "PDF",
+    desc: "View PDF →",
+    link: "https://drive.google.com/file/d/1jKIEHs4lQsUFZw7AWdpL8jC4i51l3xmB/view?usp=drivesdk",
   },
    {
     icon: "/assets/resources/icon-laptop.png",
     title: "Track Rubrics",
     subtitle: "Google Doc",
     desc: "View in Google Docs →",
-    link: "https://docs.google.com/document/d/1Pwn8jlcHVDqROoFGjuSoLnTmuVGqSfzV0AtS3NmrYyI/edit?tab=t.0#heading=h.vbkj402lsito",
+    link: "https://tinyurl.com/WINFOTrackRubrics",
   },
 ];
 
 const devLinks = [
   { label: "Schedule", url: "/#schedule" },
   { label: "Track Descriptions", url: "/#prize-tracks" },
-  { label: "HUB & Campus Map", url: "https://docs.google.com/document/d/1Pwn8jlcHVDqROoFGjuSoLnTmuVGqSfzV0AtS3NmrYyI/edit?tab=t.0#heading=h.brp045rbcq9t" },
+  { label: "HUB & Campus Map", action: "map" },
 ];
 
 function MentorCard({ icon, title, subtitle, desc, link }) {
@@ -50,11 +50,15 @@ function MentorCard({ icon, title, subtitle, desc, link }) {
   );
 }
 
-function MentorTiles({ items }) {
+function MentorTiles({ items, onMap }) {
   return (
     <div className="mentor-tiles">
       {items.map((item) =>
-        item.url.startsWith("/") ? (
+        item.action === "map" ? (
+          <button type="button" className="mentor-tile" key={item.label} onClick={onMap}>
+            {item.label}
+          </button>
+        ) : item.url.startsWith("/") ? (
           <Link className="mentor-tile" key={item.label} to={item.url}>
             {item.label}
           </Link>
@@ -78,6 +82,13 @@ export default function MentorPortal() {
   const bearRef = useRef(null);
   const bearTriggered = useRef(false);
   const [bearWalking, setBearWalking] = useState(false);
+  const [showMap, setShowMap] = useState(false);
+  useEffect(() => {
+    if (!showMap) return;
+    const onKey = (e) => e.key === "Escape" && setShowMap(false);
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [showMap]);
   useEffect(() => {
     const el = bearRef.current;
     if (!el) return;
@@ -126,9 +137,27 @@ export default function MentorPortal() {
           ))}
 
           <h3 className="mentor-portal__subtitle mentor-portal__subtitle--spaced">Additional Resources</h3>
-          <MentorTiles items={devLinks} />
+          <MentorTiles items={devLinks} onMap={() => setShowMap(true)} />
         </div>
       </section>
+
+      {showMap && (
+        <div className="mentor-map" role="dialog" aria-modal="true" aria-label="HUB and campus map" onClick={() => setShowMap(false)}>
+          <div className="mentor-map__panel" onClick={(e) => e.stopPropagation()}>
+            <div className="mentor-map__header">
+              <h3>HUB &amp; Campus Map</h3>
+              <button type="button" className="mentor-map__close" onClick={() => setShowMap(false)} aria-label="Close map">×</button>
+            </div>
+            <div className="mentor-map__body">
+              <img
+                className="mentor-map__img"
+                src="/assets/mentor-portal/campus-map.png"
+                alt="UW campus map showing the HUB, and the HUB second floor plan. The hackathon is in the North Ballroom (211A) on the 2nd floor."
+              />
+            </div>
+          </div>
+        </div>
+      )}
 
       <section className="mentor-portal__bottom">
         <div className="boat-scene">

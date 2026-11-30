@@ -518,3 +518,66 @@
     animation: mentor-bear-walk 3.5s ease-in-out forwards;
   }
 }
+/* In-page HUB & campus map */
+button.mentor-tile {
+  cursor: pointer;
+}
+
+.mentor-map {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: rgba(4, 11, 23, 0.8);
+}
+
+.mentor-map__panel {
+  width: min(820px, 100%);
+  background: #0d1a2b;
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  border-radius: 20px;
+  overflow: hidden;
+  color: #FFFFFF;
+}
+
+.mentor-map__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 20px;
+}
+
+.mentor-map__header h3 {
+  margin: 0;
+  font-family: var(--font-anybody);
+  font-size: 22px;
+}
+
+.mentor-map__close {
+  background: none;
+  border: none;
+  color: #FFFFFF;
+  font-size: 32px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.mentor-map__panel {
+  max-height: 90vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.mentor-map__body {
+  overflow-y: auto;
+  background: #FFFFFF;
+}
+
+.mentor-map__img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
