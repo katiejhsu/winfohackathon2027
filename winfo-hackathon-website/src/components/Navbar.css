@@ -323,6 +323,7 @@
   .navbar__link,
   .navbar__sublink {
     position: relative;
+    z-index: auto;
     isolation: auto;
     box-sizing: border-box;
     display: flex;
