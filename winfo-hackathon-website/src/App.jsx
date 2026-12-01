@@ -5,7 +5,6 @@ import Footer from "./components/Footer";
 
 import Home from "./pages/Home";
 import About from "./pages/About";
-import Register from "./pages/Register";
 import NotFound from "./pages/NotFound";
 
 import MentorPortal from "./portals/MentorPortal";
@@ -61,7 +60,6 @@ export default function App() {
           {/* ---- Main site ---- */}
           <Route path="/" element={<Home />} />
           <Route path="/about" element={<About />} />
-          <Route path="/register" element={<Register />} />
           {/* ---- Portal ---- */}
           <Route path="/mentor-portal" element={<MentorPortal />} />
           {/* ---- 404 ---- */}

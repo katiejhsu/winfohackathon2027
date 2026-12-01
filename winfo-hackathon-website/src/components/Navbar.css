@@ -34,10 +34,6 @@
   text-transform: lowercase;
 }
 
-.navbar__brand-sub {
-  color: var(--color-accent);
-}
-
 .navbar__links {
   display: flex;
   align-items: center;

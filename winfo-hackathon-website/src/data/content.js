@@ -186,24 +186,6 @@ export const faqs = [
   },
 ];
 
-export const preHackathonEvents = [
-  "CBDC x WINFO Pitch Workshop",
-  "Base44 x WINFO",
-  "Team Formation",
-  "Hack the Hackathon",
-];
-
-export const projectResources = [
-  { label: "Design Basics", url: "https://www.figma.com/resource-library/design-basics/" },
-  { label: "How to use Figma", url: "https://www.figma.com/resource-library/k-12-design-basics/" },
-  {
-    label: "How to collaborate with GitHub",
-    url: "https://medium.com/@jonathanmines/the-ultimate-github-collaboration-guide-df816e98fb67",
-  },
-  { label: "Intro to Web Dev", url: "https://www.youtube.com/watch?v=ysEN5RaKOlA" },
-  { label: "Intro to CSS Animations", url: "https://www.youtube.com/watch?v=z2LQYsZhsFw" },
-];
-
 export const aboutWinfo = {
   blurb:
     `Women in Informatics (WINFO) is a diversity organization at the Information ` +
@@ -246,12 +228,6 @@ export const pastWinners = [
     about: "Introducing the WNBA to new fans through an improved fantasy experience.",
   },
 ];
-
-export const pastWinnersLinks = {
-  recap: "https://www.instagram.com/p/DUl4qrAEp6-/?img_index=1",
-  judgingSlides:
-    "https://www.figma.com/slides/U9UfoWDtiYncSv54wT1lB5/judging-day?node-id=4108-116",
-};
 
 export const contact = {
   email: "winfo@uw.edu",

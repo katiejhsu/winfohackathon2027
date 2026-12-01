@@ -1805,7 +1805,6 @@ a.res-tile:hover {
   }
 }
 
-/* Fireflies (tree section). left/top = center of each firefly, from red-dot clicks. */
 .firefly {
   position: absolute;
   width: 2.4%;
@@ -1886,8 +1885,6 @@ a.res-tile:hover {
   }
 }
 
-/* Fishing owl (lake section), mirrored. left/top = where the owl's FEET stand (the rock).
-   --tip-x / --tip-y = where the feet sit in the DISPLAYED (mirrored) image, % of its width/height. */
 .fishing-owl {
   --tip-x: 82%;
   --tip-y: 75.4%;
@@ -1903,7 +1900,6 @@ a.res-tile:hover {
   pointer-events: none;
 }
 
-/* Owl is mirrored on the inner image; the wrapper does the positioning. */
 .fishing-owl__img {
   display: block;
   width: 100%;
@@ -1923,7 +1919,6 @@ a.res-tile:hover {
   animation: owl-frame-2 var(--fish-cycle) step-end infinite;
 }
 
-/* catch frame: on 0–35%, off 35–95%, on again 95–100% */
 @keyframes owl-frame-1 {
   0% {
     opacity: 1;
@@ -1938,7 +1933,6 @@ a.res-tile:hover {
   }
 }
 
-/* waiting frame: the exact opposite */
 @keyframes owl-frame-2 {
   0% {
     opacity: 0;

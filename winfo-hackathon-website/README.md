@@ -50,7 +50,6 @@ before `firebase deploy`, or you'll deploy the old build.
 |---|---|
 | `/` | Home: hero, theme, prize tracks, schedule, FAQ, resources, countdown |
 | `/about` | About WINFO, committee, speakers, past winners |
-| `/register` | Registration page (links to the Google Form) |
 | `/mentor-portal` | Mentor info: notes form, info packet, resources |
 | anything else | 404 page |
 
@@ -88,19 +87,3 @@ public/assets/             # all images, grouped by page
 - **Stars and constellations:** twinkle with the `twinkle` /
   `twinkle-const` keyframes in `Home.css`. About.css uses them too.
 - Everything slows down or stops for users with "reduce motion" turned on.
-
-### Breakpoints
-
-The main mobile breakpoint is `max-width: 768px` / `min-width: 769px`. The
-prize tracks section is the exception: it switches at `767px`/`768px` so the
-iPad mini (768px) gets the desktop layout.
-
----
-
-## 6. Placeholders to fill in before launch
-
-- `src/portals/MentorPortal.jsx`: the info cards still use lorem ipsum
-  descriptions.
-- `src/data/content.js` has exports nothing uses yet: `committee`,
-  `preHackathonEvents`, `projectResources`, `pastWinnersLinks`.
-  Either wire them up or delete them.

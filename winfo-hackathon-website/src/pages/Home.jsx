@@ -171,7 +171,6 @@ export default function Home() {
   return (
     <>
       <main className="home">
-        {/* 1. mountain: hero */}
         <section
           className="bg-slice home-s1"
         >
@@ -221,7 +220,6 @@ export default function Home() {
           />
         </section>
 
-        {/* 2. giant tree: section two */}
         <section
           className="bg-slice home-s2"
         >
@@ -294,7 +292,6 @@ export default function Home() {
           </p>
         </section>
 
-        {/* 3. dark forest to cave: theme + video */}
         <section
           className="bg-slice home-s3"
         >
@@ -362,7 +359,6 @@ export default function Home() {
           <p className="section-four-caption">Highlight Reel From Winfo&#8217;s 2026 Hackathon</p>
         </section>
 
-        {/* 4. clouds: prize tracks */}
         <section className="bg-slice home-s4">
           <div id="prize-tracks" className="section-five-content">
             <h2 className="tracks-heading">Prize Tracks</h2>
@@ -394,7 +390,6 @@ export default function Home() {
           </div>
         </section>
 
-        {/* 5. blue sky to mountain lake: schedules */}
         <section className="bg-slice home-s5">
           <img ref={elkRef} src="assets/characters/elk-paragliding.png" alt="elk paragliding" className="elk-paragliding" />
           <div id="schedule" className="section-six-content">
@@ -435,7 +430,6 @@ export default function Home() {
           <img ref={owlRef} onLoad={() => window.dispatchEvent(new Event("resize"))} src="assets/characters/owl-paragliding.png" className="owl-paragliding" alt="owl paragliding" />
         </section>
 
-        {/* 6. water fading to black: FAQ */}
         <section className="bg-slice home-s6">
           <div id="faq" className="section-seven-content">
             <h2 className="section-faq__heading">Frequently Asked Questions</h2>
@@ -462,7 +456,6 @@ export default function Home() {
           </div>
         </section>
 
-        {/* 7. night sky: resources */}
         <section className="bg-slice home-s7">
           <img src="assets/characters/stars1.png" alt="star" className="stars1-0" />
           <img src="assets/characters/stars1.png" alt="star" className="stars1-1" />
@@ -498,7 +491,6 @@ export default function Home() {
           </div>
         </section>
 
-        {/* 8. fire: countdown */}
         <section className="bg-slice home-s8">
           <div className="section-nine-content">
             <h2 className="section-nine-heading">Are You Ready To Reach New Heights?</h2>
