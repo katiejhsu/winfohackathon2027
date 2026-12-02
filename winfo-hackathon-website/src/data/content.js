@@ -146,7 +146,7 @@ export const faqs = [
   },
   {
     q: "Can I join remotely?",
-    a: "This year's hackathon is in-person only so we can foster community and collaboration.",
+    a: "Unfortunately, you cannot join remotely. This year's hackathon is in-person only so we can foster community and collaboration.",
   },
   {
     q: "What do I need to prepare?",
@@ -154,7 +154,7 @@ export const faqs = [
   },
   {
     q: "How does mentorship work?",
-    a: "Throughout the hackathon, we'll host two shifts of industry professionals aligned with your track. Mentors stop by to share feedback and suggestions as you work. When you're ready, signal your team's flag and they'll dive in.",
+    a: "Throughout the hackathon, we'll host three mentoring rounds with industry professionals aligned with your track. Mentors stop by to share feedback and suggestions as you work. When you're ready, signal your team's flag and they'll dive in.",
   },
   {
     q: "Does my solution have to be coded?",
@@ -174,7 +174,7 @@ export const faqs = [
   },
   {
     q: "Will there be training prior to the hackathon?",
-    a: "Yes! We're hosting two workshops before the event, plus sharing guides on Figma and GitHub to help you get started. Watch our socials for details.",
+    a: "Yes! We're hosting 3 workshops before the event: Team Formation to meet other hackers and form teams, Base44 for quick project building with Figma tips, and Hack the Hackathon for everything you need to know before hackathon day. See Pre-Hackathon Workshops and Events below for dates and locations.",
   },
   {
     q: "Will food be provided?",
@@ -231,7 +231,7 @@ export const pastWinners = [
 
 export const contact = {
   email: "winfo@uw.edu",
-  instagram: "https://www.instagram.com/uwwinfo/",
+  instagram: "https://www.instagram.com/winfohackathon/",
   linkedin: "https://www.linkedin.com/company/women-in-informatics/",
   youtube: "https://www.youtube.com/@uw_winfo",
   facebook: "https://www.facebook.com/groups/winfouw/",
