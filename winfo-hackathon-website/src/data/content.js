@@ -162,7 +162,7 @@ export const faqs = [
   },
   {
     q: "Do I need to have a team before the event?",
-    a: "Not at all. You'll have chances to meet collaborators before and during the hackathon. Join our Team Formation event to connect with other participants.",
+    a: "Not at all. You'll have chances to meet collaborators before and during the hackathon. Join our **Team Formation** event to connect with other participants.",
   },
   {
     q: "Who can participate in the hackathon?",
@@ -174,7 +174,7 @@ export const faqs = [
   },
   {
     q: "Will there be training prior to the hackathon?",
-    a: "Yes! We're hosting 3 workshops before the event: Team Formation to meet other hackers and form teams, Base44 for quick project building with Figma tips, and Hack the Hackathon for everything you need to know before hackathon day. See Pre-Hackathon Workshops and Events below for dates and locations.",
+    a: "Yes! We're hosting 3 workshops before the event: **Team Formation** to meet other hackers and form teams, **Base44** for quick project building with Figma tips, and **Hack the Hackathon** for everything you need to know before hackathon day. See Pre-Hackathon Workshops and Events below for dates and locations.",
   },
   {
     q: "Will food be provided?",

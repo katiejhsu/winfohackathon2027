@@ -29,6 +29,12 @@ function linkifyEmail(text) {
   );
 }
 
+function renderAnswer(text) {
+  return text.split(/\*\*(.+?)\*\*/g).map((part, i) =>
+    i % 2 === 1 ? <strong key={i}>{part}</strong> : <span key={i}>{linkifyEmail(part)}</span>
+  );
+}
+
 function ResourceCard({ icon, title, when, desc }) {
   return (
     <div className="res-card">
@@ -447,7 +453,7 @@ export default function Home() {
                       <span className="section-faq__chevron" aria-hidden="true">{isOpen ? "\u2303" : "\u2304"}</span>
                     </button>
                     {isOpen && (
-                      <div className="section-faq__answer">{linkifyEmail(item.a)}</div>
+                      <div className="section-faq__answer">{renderAnswer(item.a)}</div>
                     )}
                   </div>
                 );
