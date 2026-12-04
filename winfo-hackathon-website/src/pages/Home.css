@@ -39,7 +39,7 @@
 
 .section-one-content {
   position: absolute;
-  top: 7%;
+  top: 5%;
   left: 14.3vw;
   width: 56vw;
   z-index: 1;
@@ -975,7 +975,7 @@
 }
 
 .home-s1 {
-  aspect-ratio: 1728 / 3203;
+  aspect-ratio: 1728 / 3110;
   background-image: url("/assets/home/home_background_1_new.png");
   background-color: #5f8aa8;
 }
