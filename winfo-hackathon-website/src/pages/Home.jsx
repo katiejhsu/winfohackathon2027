@@ -352,17 +352,19 @@ export default function Home() {
             <p className="section-three-body">
               {themeStory.paragraph4} <strong>bold new possibilities</strong>.
             </p>
+            <div className="section-four-video">
+              <iframe
+                className="section-four-content"
+                src="https://www.youtube.com/embed/7dFSPF8vwVo?si=d8kmyEUU2H37yE3j"
+                title="YouTube video player"
+                frameBorder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerPolicy="strict-origin-when-cross-origin"
+                allowFullScreen
+              ></iframe>
+              <p className="section-four-caption">Highlight Reel From Winfo&#8217;s 2026 Hackathon</p>
+            </div>
           </div>
-          <iframe
-            className="section-four-content"
-            src="https://www.youtube.com/embed/7dFSPF8vwVo?si=d8kmyEUU2H37yE3j"
-            title="YouTube video player"
-            frameBorder="0"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-            referrerPolicy="strict-origin-when-cross-origin"
-            allowFullScreen
-          ></iframe>
-          <p className="section-four-caption">Highlight Reel From Winfo&#8217;s 2026 Hackathon</p>
         </section>
 
         <section className="bg-slice home-s4">

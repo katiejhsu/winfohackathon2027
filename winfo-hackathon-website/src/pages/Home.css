@@ -323,23 +323,33 @@
 
 }
 
-.section-four-content {
+/* Wrapper positions the video; the caption flows directly beneath it */
+/* Lives inside .section-three-content, so top is relative to it
+   (110vw on the page minus that block's 32.08vw offset). */
+.section-four-video {
   position: absolute;
-  top: 110vw;
+  top: calc(110vw - 32.08vw);
   left: 50%;
   transform: translateX(-50%);
+  width: 50vw;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2vw;
+}
+
+.section-four-content {
+  display: block;
   border-radius: 30px;
   overflow: hidden;
-  width: 50vw;
+  width: 100%;
   aspect-ratio: 16 / 9;
 }
 
 .section-four-caption {
-  position: absolute;
-  top: calc(110vw + 50vw * 9 / 16 + 2vw);
-  left: 50%;
-  transform: translateX(-50%);
   width: 60vw;
+  flex-shrink: 0;
   text-align: center;
   margin: 0;
   font-family: var(--font-share-tech);
@@ -1679,6 +1689,15 @@
     width: 80vw;
   }
 
+  /* Flow the video right after the theme text so it can never overlap it */
+  .section-four-video {
+    position: relative;
+    top: auto;
+    left: auto;
+    transform: none;
+    margin: 6vw auto 0;
+  }
+
   .section-four-caption {
     font-size: max(1.6vw, 9px);
   }
@@ -1809,15 +1828,9 @@ a.res-tile:hover {
 }
 
 @media (max-width: 767px) {
-  .section-four-content {
+  .section-four-video {
     width: 66vw;
-    top: 60vh;
     z-index: 10;
-  }
-
-  .section-four-caption {
-    top: calc(140vw + 50vw * 9 / 16 + 2vw);
-
   }
 
 
