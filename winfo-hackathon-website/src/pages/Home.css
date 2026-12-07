@@ -468,7 +468,7 @@
 .tracks-focus-list {
   font-family: var(--font-jost);
   font-weight: 600;
-  font-size: var(--fs-small);
+  font-size: var(--fs-body);
   margin: 0;
   padding-left: 1.4em;
 }
@@ -621,7 +621,7 @@
   color: #FFFFFF;
   font-family: var(--font-jost);
   font-weight: 600;
-  font-size: var(--fs-body-2);
+  font-size: var(--fs-body);
   text-align: left;
   cursor: pointer;
 }
@@ -635,7 +635,7 @@
 .section-faq__answer {
   font-family: var(--font-jost);
   font-weight: 400;
-  font-size: var(--fs-body-2);
+  font-size: var(--fs-body);
   line-height: 1.6;
   color: rgba(255, 255, 255, 0.85);
   max-width: 100%;
