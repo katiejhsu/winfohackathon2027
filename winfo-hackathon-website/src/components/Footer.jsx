@@ -8,7 +8,7 @@ const socials = [
   { label: "linkedin", icon: "linkedin", href: contact?.linkedin },
   { label: "youTube", icon: "youtube", href: contact?.youtube },
   { label: "facebook", icon: "facebook", href: contact?.facebook ?? "https://www.facebook.com/groups/winfouw/" },
-].filter((s) => s.href); 
+].filter((s) => s.href);
 
 export default function Footer() {
   return (
@@ -26,12 +26,7 @@ export default function Footer() {
         <hr className="footer__divider" />
         <div className="footer__legal">
           <p>
-            The University of Washington is committed to providing access, equal
-            opportunity, and reasonable accommodations in its services, programs,
-            activities, education, and employment for individuals with disabilities.
-            To request disability accommodation, contact the Disability Service
-            Office at least one day in advance by phone at 206.543.6450,
-            206.543.6452/TTY, 206.685.7264/FAX, or email at dso@uw.edu.
+            WINFO is committed to providing access, equal opportunity, and reasonable accommodations at our hackathon for individuals with disabilities. If you need to request an accommodation, please contact us at winfo@uw.edu as soon as possible.
           </p>
           <p>
             The views expressed at this program are not necessarily those of the

@@ -264,6 +264,10 @@
 }
 
 @media (max-width: 786px) {
+  .navbar__inner {
+    justify-content: flex-end;
+  }
+
   .navbar__toggle {
     display: flex;
     z-index: 0;
@@ -275,10 +279,10 @@
     left: 0;
     right: 0;
     flex-direction: column;
-    align-items: center;
+    align-items: flex-end;
     text-align: center;
     margin: 0;
-    padding: 0 0 10px;
+    padding: 0 28px 10px 0;
     gap: 0;
     list-style: none;
     transform: translateY(-120%);
