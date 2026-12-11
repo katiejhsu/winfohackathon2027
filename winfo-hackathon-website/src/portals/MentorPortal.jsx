@@ -162,7 +162,7 @@ export default function MentorPortal() {
       <section className="mentor-portal__bottom">
         <div className="boat-scene">
           <img
-            src="/assets/mentor-portal/mascots-boating.png"
+            src="/assets/mentor-portal/mascots-boating.webp"
             alt="Mascots on a boat"
             className="mascots-boating"
           />

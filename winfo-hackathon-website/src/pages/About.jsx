@@ -7,17 +7,17 @@ import UseGliderScroll from "../hooks/UseGliderScroll";
 const BADGE_ROWS = [2, 3, 4, 2];
 
 const badges = [
-  "/assets/about/badge-18.png",
-  "/assets/about/badge-19.png",
-  "/assets/about/badge-6.png",
-  "/assets/about/badge-7.png",
-  "/assets/about/badge-16.png",
-  "/assets/about/badge-11.png",
-  "/assets/about/badge-12.png",
-  "/assets/about/badge-20.png",
-  "/assets/about/badge-8.png",
-  "/assets/about/badge-9.png",
-  "/assets/about/badge-15.png",
+  "/assets/about/badge-18.webp",
+  "/assets/about/badge-19.webp",
+  "/assets/about/badge-6.webp",
+  "/assets/about/badge-7.webp",
+  "/assets/about/badge-16.webp",
+  "/assets/about/badge-11.webp",
+  "/assets/about/badge-12.webp",
+  "/assets/about/badge-20.webp",
+  "/assets/about/badge-8.webp",
+  "/assets/about/badge-9.webp",
+  "/assets/about/badge-15.webp",
 ];
 
 const badgeRows = [];
@@ -134,8 +134,8 @@ export default function About() {
         <section
           className="bg-slice sunset"
         >
-          <img ref={elkRef} src="assets/characters/elk-paragliding.png" alt="elk paragliding" className="elk-paragliding-about" />
-          <img ref={owlRef} src="assets/characters/owl-paragliding.png" alt="owl" className="owl-paragliding-about" />
+          <img ref={elkRef} src="assets/characters/elk-paragliding.webp" alt="elk paragliding" className="elk-paragliding-about" />
+          <img ref={owlRef} src="assets/characters/owl-paragliding.webp" alt="owl" className="owl-paragliding-about" />
 
           <div className="committee-intro">
             <h2 className="committee-header">The WINFO Hackathon <br /> Committee</h2>
@@ -188,7 +188,7 @@ export default function About() {
           <img src="assets/characters/stars3.png" alt="3 stars" className="stars3-0-about" />
           <img src="assets/characters/stars3.png" alt="3 stars" className="stars3-1-about" />
           <img src="assets/characters/owl-const.png" alt="owl constellation" className="owl-const-about" />
-          <img src="assets/characters/goat-const.png" alt="goat constellation" className="goat-const-about" />
+          <img src="assets/characters/goat-const.webp" alt="goat constellation" className="goat-const-about" />
           <div id="past-winners" className="last-years-winners">
             <h2 className="last-years-winners-header">Last Year's Winners</h2>
             <h3 className="winner-heading">{pastWinners[0].track} – “{pastWinners[0].project}”</h3>

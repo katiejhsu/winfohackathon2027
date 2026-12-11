@@ -209,7 +209,7 @@ export default function Home() {
                 <feDisplacementMap in="SourceGraphic" in2="noise" scale="28" xChannelSelector="R" yChannelSelector="G" />
               </filter>
             </svg>
-            <img src="/assets/home/ribbon.png" className="ribbon-img" alt="Hikers, get ready to trek" />
+            <img src="/assets/home/ribbon.webp" className="ribbon-img" alt="Hikers, get ready to trek" />
             <span className="ribbon-sheen" aria-hidden="true"></span>
           </div>
           <img
@@ -220,7 +220,7 @@ export default function Home() {
           />
           <img
             ref={goatRef}
-            src="/assets/characters/goat.png"
+            src="/assets/characters/goat.webp"
             alt="Goat hiking up the forest trail"
             className={`trail-goat${goatWalking ? " trail-goat--walk" : ""}`}
           />
@@ -230,12 +230,12 @@ export default function Home() {
           className="bg-slice home-s2"
         >
           <img
-            src="/assets/characters/elk-hiking.png"
+            src="/assets/characters/elk-hiking.webp"
             alt="Elk hiking through the forest"
             className="elk-hiking"
           />
           <img
-            src="/assets/characters/elk-hiking.png"
+            src="/assets/characters/elk-hiking.webp"
             alt=""
             aria-hidden="true"
             className="elk-hiking"
@@ -303,12 +303,12 @@ export default function Home() {
         >
           <div className="fishing-owl">
             <img
-              src="/assets/characters/fishing-owl1.png"
+              src="/assets/characters/fishing-owl1.webp"
               alt="Owl fishing in the river"
               className="fishing-owl__img fishing-owl__img--1"
             />
             <img
-              src="/assets/characters/fishing-owl2.png"
+              src="/assets/characters/fishing-owl2.webp"
               alt=""
               aria-hidden="true"
               className="fishing-owl__img fishing-owl__img--2"
@@ -378,7 +378,7 @@ export default function Home() {
                   <img
                     ref={(el) => (trackBadgeRefs.current[i] = el)}
                     data-track-index={i}
-                    src={`/assets/characters/track-${["goat", "otter", "moose", "owl"][i]}.png`}
+                    src={`/assets/characters/track-${["goat", "otter", "moose", "owl"][i]}.webp`}
                     alt={`${t.name} track badge`}
                     className={`tracks-badge${trackWiggleIndex[i] ? " tracks-badge--wiggle" : ""}`}
                   />
@@ -399,7 +399,7 @@ export default function Home() {
         </section>
 
         <section className="bg-slice home-s5">
-          <img ref={elkRef} src="assets/characters/elk-paragliding.png" alt="elk paragliding" className="elk-paragliding" />
+          <img ref={elkRef} src="assets/characters/elk-paragliding.webp" alt="elk paragliding" className="elk-paragliding" />
           <div id="schedule" className="section-six-content">
             <h2 className="section-schedule-heading">Schedules</h2>
             <h3 className="section-schedule-day-title">Hackathon Day</h3>
@@ -435,7 +435,7 @@ export default function Home() {
             </ul>
             <p className="schedules-disclaimer">The exact schedule will be sent out closer to the hackathon date</p>
           </div>
-          <img ref={owlRef} onLoad={() => window.dispatchEvent(new Event("resize"))} src="assets/characters/owl-paragliding.png" className="owl-paragliding" alt="owl paragliding" />
+          <img ref={owlRef} onLoad={() => window.dispatchEvent(new Event("resize"))} src="assets/characters/owl-paragliding.webp" className="owl-paragliding" alt="owl paragliding" />
         </section>
 
         <section className="bg-slice home-s6">
@@ -471,7 +471,7 @@ export default function Home() {
           <img src="assets/characters/stars3.png" alt="3 stars" className="stars3-0" />
           <img src="assets/characters/stars3.png" alt="3 stars" className="stars3-1" />
           <img src="assets/characters/owl-const.png" alt="owl constellation" className="owl-const" />
-          <img src="assets/characters/goat-const.png" alt="goat constellation" className="goat-const" />
+          <img src="assets/characters/goat-const.webp" alt="goat constellation" className="goat-const" />
           <div id="resources" className="section-eight-content">
             <h2 className="res-heading">Resources</h2>
 

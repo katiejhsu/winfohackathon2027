@@ -150,8 +150,8 @@
 .ribbon-sheen {
   position: absolute;
   inset: 0;
-  -webkit-mask-image: url("/assets/home/ribbon.png");
-  mask-image: url("/assets/home/ribbon.png");
+  -webkit-mask-image: url("/assets/home/ribbon.webp");
+  mask-image: url("/assets/home/ribbon.webp");
   -webkit-mask-size: 100% 100%;
   mask-size: 100% 100%;
   background: linear-gradient(105deg,
