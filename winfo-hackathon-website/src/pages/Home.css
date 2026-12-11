@@ -976,7 +976,7 @@
 
 .home-s1 {
   aspect-ratio: 1728 / 3203;
-  background-image: url("/assets/home/home_background_1_new.png");
+  background-image: url("/assets/home/home_background_1_new.webp");
   background-color: #5f8aa8;
 }
 
@@ -1040,7 +1040,7 @@
 
 .home-s2 {
   aspect-ratio: 1728 / 3813;
-  background-image: url("/assets/home/home_background_2_new.png");
+  background-image: url("/assets/home/home_background_2_new.webp");
   background-color: #1f3a1a;
 }
 
@@ -1193,25 +1193,25 @@
 
 .home-s3 {
   aspect-ratio: 1728 / 3797;
-  background-image: url("/assets/home/home_background_3_new.png");
+  background-image: url("/assets/home/home_background_3_new.webp");
   background-color: #05080a;
 }
 
 .home-s4 {
   aspect-ratio: 1728 / 4969;
-  background-image: url("/assets/home/home_background_4_new.png");
+  background-image: url("/assets/home/home_background_4_new.webp");
   background-color: #dfe6ee;
 }
 
 .home-s5 {
   aspect-ratio: 1728 / 4758;
-  background-image: url("/assets/home/home_background_5_new.png");
+  background-image: url("/assets/home/home_background_5_new.webp");
   background-color: #7fb2e8;
 }
 
 .home-s6 {
   aspect-ratio: 1728 / 2426;
-  background-image: url("/assets/home/home_background_6_new.png");
+  background-image: url("/assets/home/home_background_6_new.webp");
   background-color: #06282c;
 }
 
@@ -1348,7 +1348,7 @@
 
 .home-s7 {
   min-height: calc(100vw * 2421 / 1728);
-  background-image: url("/assets/home/home_background_7_new.png");
+  background-image: url("/assets/home/home_background_7_new.webp");
   background-color: #0a1020;
   background-size: 100% 100%;
   display: flow-root;
@@ -1357,7 +1357,7 @@
 
 .home-s8 {
   min-height: calc(100vw * 2526 / 1728);
-  background-image: url("/assets/home/home_background_8_new.png");
+  background-image: url("/assets/home/home_background_8_new.webp");
   background-color: #1e1e1e;
   background-size: 100% auto;
   background-position: center top;

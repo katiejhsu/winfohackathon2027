@@ -123,9 +123,9 @@ export default function About() {
               VISIT WINFO.ISCHOOL.UW.EDU
             </a>
             <div className="about-gallery">
-              <img src="assets/about/about-winfo-1.png" alt="WINFO team" />
-              <img src="assets/about/about-winfo-2.png" alt="WINFO event" />
-              <img src="assets/about/about-winfo-3.png" alt="WINFO team" />
+              <img src="assets/about/about-winfo-1.webp" alt="WINFO team" />
+              <img src="assets/about/about-winfo-2.webp" alt="WINFO event" />
+              <img src="assets/about/about-winfo-3.webp" alt="WINFO team" />
             </div>
           </div>
 
@@ -215,7 +215,7 @@ export default function About() {
         >
           <div className="campfire-mascots-section">
             <div>
-              <img alt="animals around a campfire" src="assets/about/campfire-mascots.png" className="campfire-mascots" />
+              <img alt="animals around a campfire" src="assets/about/campfire-mascots.webp" className="campfire-mascots" />
             </div>
             <div className="campfire-fx" aria-hidden="true">
               <span className="campfire-glow"></span>

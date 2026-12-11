@@ -32,14 +32,14 @@
 
 .mentor-portal__top {
   aspect-ratio: 1728 / 3210;
-  background-image: url("/assets/mentor-portal/mentor-portal.png");
+  background-image: url("/assets/mentor-portal/mentor-portal.webp");
   background-color: #040b17;
   background-position: center top;
 }
 
 .mentor-portal__bottom {
   aspect-ratio: 1728 / 1892;
-  background-image: url("/assets/mentor-portal/mentor-portal.png");
+  background-image: url("/assets/mentor-portal/mentor-portal.webp");
   background-position: center bottom;
   background-color: #080c10;
 }

@@ -151,7 +151,7 @@ export default function MentorPortal() {
             <div className="mentor-map__body">
               <img
                 className="mentor-map__img"
-                src="/assets/mentor-portal/campus-map.png"
+                src="/assets/mentor-portal/campus-map.webp"
                 alt="UW campus map showing the HUB, and the HUB second floor plan. The hackathon is in the North Ballroom (211A) on the 2nd floor."
               />
             </div>

@@ -505,7 +505,7 @@ export default function Home() {
           </div>
           <div className="campfire-mascots-section-home">
             <div>
-              <img alt="animals around a campfire" src="assets/about/campfire-mascots.png" className="campfire-mascots-home" />
+              <img alt="animals around a campfire" src="assets/about/campfire-mascots.webp" className="campfire-mascots-home" />
             </div>
             <div className="campfire-fx" aria-hidden="true">
               <span className="campfire-glow"></span>

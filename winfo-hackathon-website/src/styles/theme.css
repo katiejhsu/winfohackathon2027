@@ -127,7 +127,7 @@ button {
 
 .page-hero {
   padding: calc(var(--nav-height) + 64px) 0 64px;
-  background: url("/assets/home/home_background_7_new.png") no-repeat;
+  background: url("/assets/home/home_background_7_new.webp") no-repeat;
   background-size: cover;
   height: 100vh;
   color: var(--color-white);
